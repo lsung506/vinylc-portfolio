@@ -7,7 +7,7 @@
 */ 
 
 // Configuration require 
-vcui.require.config( {baseUrl: '/js', waitSeconds: 0, paths: { 
+vcui.require.config( {baseUrl: './assets/js', waitSeconds: 0, paths: { 
     'jquery.easing': 'libs/jquery.easing-1.4.1.min', 
     'jquery.transit': 'libs/jquery.transit-0.9.12.min', 
     'greensock': 'libs/TweenMax-2.0.2.min', 
