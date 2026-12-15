@@ -407,15 +407,11 @@ define( 'vinylc/header', requireArr, function( $, transit, core, greensock, body
             if( scrolltop > 0 ) { 
                 if( !this.$el.hasClass('vinylc') ) { 
                     this.$el.addClass('vinylc'); 
-                    this.$logoVinylc.hide(); 
-                    this.$logoVc.show(); 
                 } 
 
             } else { 
                 if( this.$el.hasClass('vinylc') ) { 
                     this.$el.removeClass('vinylc'); 
-                    this.$logoVinylc.show(); 
-                    this.$logoVc.hide(); 
                 } 
             } 
         },
